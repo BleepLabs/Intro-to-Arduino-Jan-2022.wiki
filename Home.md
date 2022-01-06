@@ -16,7 +16,7 @@ Digital and analog i/o
    
 **Class 2:**    
 Using the breadboard  
-Getting the Arduino IDE running   
+Using the Arduino IDE   
 Your first code  
 More basic syntax      
   
