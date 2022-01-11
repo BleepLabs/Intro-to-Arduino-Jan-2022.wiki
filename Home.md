@@ -19,7 +19,7 @@ Teensy 3.2 pins:
 [Arduino Reference](https://www.arduino.cc/reference/en/)  
 [Commented code from Class 1](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/Intro-to-Arduino-Jan-2022/tree/main/Class_1)  
   
-Homework: Download and install the Arduino IDE using this guide. 
+Homework: Download and install the Arduino IDE using [this guide](https://github.com/BleepLabs/Intro-to-Arduino-Jan-2022/wiki/Arduino-software-first-steps).  Don't worry if you have issues, we'll go over it at the beginning of next class.  
     
    
 **Class 2:**    
