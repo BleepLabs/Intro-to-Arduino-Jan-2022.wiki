@@ -10,9 +10,13 @@ You can also use [Pastebin](https://pastebin.com/) or [gist](https://gist.github
 **Tentative class schedule:**    
     
 **Class 1:**    
-What is Arduino?  
-Basic syntax   
-Digital and analog i/o   
+Teensy 3.2 pins:  
+![](https://raw.githubusercontent.com/BleepLabs/Intro-to-Arduino-Jan-2022/main/Documents/teensy32pins.png)  
+  
+[Arduino Reference](https://www.arduino.cc/reference/en/)  
+  
+[Commented code from Class 1](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/Intro-to-Arduino-Jan-2022/tree/main/Class_1)  
+  
    
 **Class 2:**    
 Using the breadboard  
