@@ -6,17 +6,21 @@ Zoom recordings will be sent to you via email as this page is public.
     
 High tech code sharing system: [Paste is the Place](https://docs.google.com/document/d/1oBrYN54ojTY1UlSxNmihalkF6s6r3IirpRY0Y-UbBBY/edit)    
 You can also use [Pastebin](https://pastebin.com/) or [gist](https://gist.github.com/) and send me a link but you'll need to make an account.
+  
+
+Teensy 3.2 pins:  
+![](https://raw.githubusercontent.com/BleepLabs/Intro-to-Arduino-Jan-2022/main/Documents/teensy32pins.png)    
+  
+   
    
 **Tentative class schedule:**    
     
-**Class 1:**    
-Teensy 3.2 pins:  
-![](https://raw.githubusercontent.com/BleepLabs/Intro-to-Arduino-Jan-2022/main/Documents/teensy32pins.png)  
-  
+### Class 1:    
 [Arduino Reference](https://www.arduino.cc/reference/en/)  
-  
 [Commented code from Class 1](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/Intro-to-Arduino-Jan-2022/tree/main/Class_1)  
   
+Homework: Download and install the Arduino IDE using this guide. 
+    
    
 **Class 2:**    
 Using the breadboard  
