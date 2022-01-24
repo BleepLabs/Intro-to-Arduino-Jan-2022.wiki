@@ -23,10 +23,8 @@ Homework: Download and install the Arduino IDE using [this guide](https://github
     
    
 **Class 2:**    
-Using the breadboard  
-Using the Arduino IDE   
-Your first code  
-More basic syntax      
+[Notes](https://github.com/BleepLabs/Intro-to-Arduino-Jan-2022/raw/main/Documents/Class%202%20notes%20-%20First%20breadboard%20circuits.pdf)  
+[Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/Intro-to-Arduino-Jan-2022/tree/main/Class_2)   
   
 **Class 3:**    
 Using the addressable LED grid     
