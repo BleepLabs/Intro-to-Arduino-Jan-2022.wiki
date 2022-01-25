@@ -25,6 +25,7 @@ Homework: Download and install the Arduino IDE using [this guide](https://github
 **Class 2:**    
 [Notes](https://github.com/BleepLabs/Intro-to-Arduino-Jan-2022/raw/main/Documents/Class%202%20notes%20-%20First%20breadboard%20circuits.pdf)  
 [Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/Intro-to-Arduino-Jan-2022/tree/main/Class_2)   
+[Other examples](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek--light-and-sound--examples. ) Set USB type to midi in tools menu. 
   
 **Class 3:**    
 Using the addressable LED grid     
