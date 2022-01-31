@@ -28,7 +28,8 @@ Homework: Download and install the Arduino IDE using [this guide](https://github
 [Other examples](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek--light-and-sound--examples) Set USB type to midi in tools menu. 
   
 **Class 3:**    
-Using the addressable LED grid     
+[Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/Intro-to-Arduino-Jan-2022/tree/main/Class_3)   
+ 
 
 **Class 4:**     
 More LED fun  
