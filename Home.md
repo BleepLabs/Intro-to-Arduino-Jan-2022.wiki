@@ -29,7 +29,28 @@ Homework: Download and install the Arduino IDE using [this guide](https://github
   
 **Class 3:**    
 [Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/Intro-to-Arduino-Jan-2022/tree/main/Class_3)   
- 
+Code prompts
+
+Add a third pot to simply change the hue saturation and brightness of a line or bitmap or the whole screen.  
+This might clear up what were were talking about regarding the colors being less apparent at lower brightness.   
+Since the pixel setting need 0-1.0 and the pot returns 1024 try something like   
+`Hue1 = analogRead(A0)/1023.0` where hue1 is a float.   
+  
+Use the two pots to change the color of one side of the screen, as in the top 4 rows, and one pot controls the other side  
+When the button is pressed flip between a horizontal and vertical split  
+What about diagonal?   
+You could use bitmaps or a few ifs.   
+  
+Expand on the firework code  
+Make the explosion dots only appear in a 5x5 box around the last position of the dot in mode 1  
+Add another mode where the fireworks continue but as a different color  
+   
+Draw a random shape when a button is pressed   
+Use LFOs or randoms to decide the positions of lines or shapes    
+   
+Make an animation using a thee dimensional array stating with "Class_3-Promp_example_1_3d_array" in the code download.     
+Use one pot to control what frame is being shown and one to change colors   
+   
 
 **Class 4:**     
 More LED fun  
