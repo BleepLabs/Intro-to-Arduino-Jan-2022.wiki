@@ -53,7 +53,10 @@ Use one pot to control what frame is being shown and one to change colors
    
 
 **Class 4:**     
-More LED fun  
+[Breadboard setup](https://github.com/BleepLabs/Intro-to-Arduino-Jan-2022/raw/main/Documents/Class%204%20breadboard%20setup.pdf)  
+[Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/Intro-to-Arduino-Jan-2022/tree/main/Class_4)   
+At the end of class we'll do a little bit of audio so have some headphones with a 1/8" jack or an amp ready.  
+  
   
 **Class 5:**       
 Basic audio   
