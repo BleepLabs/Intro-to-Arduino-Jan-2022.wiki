@@ -59,7 +59,14 @@ At the end of class we'll do a little bit of audio so have some headphones with 
   
   
 **Class 5:**       
-Basic audio   
+Review  
+[Synth 101](https://github.com/BleepLabs/Bleep-wiki/wiki/General-Synthesis-Basics)  
+     
+Prompts:  
+- Sequence the drum sounds using an array and timing if.  
+- Use touch contacts tor trigger drums and changer their frequency or pitchMod
+- Incorporate LEDs using the same mechanism that triggers the sound or [peak](https://www.pjrc.com/teensy/gui/?info=AudioAnalyzePeak)  
+  
   
 **Class 6:**    
 Touch and accelerometer input  
