@@ -66,6 +66,8 @@ Prompts:
 - Sequence the drum sounds using an array and timing if.  
 - Use touch contacts tor trigger drums and changer their frequency or pitchMod
 - Incorporate LEDs using the same mechanism that triggers the sound or [peak](https://www.pjrc.com/teensy/gui/?info=AudioAnalyzePeak)  
+- Play a sequence of notes on a waveform using the chromatic array. 
+
   
   
 **Class 6:**    
