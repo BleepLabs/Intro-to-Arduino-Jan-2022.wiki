@@ -71,7 +71,8 @@ Prompts:
   
   
 **Class 6:**    
-More on audio   
+"Etch-A-Beat"   
+More on audio    
   
 **Class 7:**    
 Accelerometer input  
