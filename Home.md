@@ -71,10 +71,10 @@ Prompts:
   
   
 **Class 6:**    
-Touch and accelerometer input  
 More on audio   
   
 **Class 7:**    
+Accelerometer input  
 Putting it all together  
   
 
