@@ -71,8 +71,11 @@ Prompts:
   
   
 **Class 6:**    
+[Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/Intro-to-Arduino-Jan-2022/tree/main/Class_6)    
 "Etch-A-Beat"   
-More on audio    
+[Bits and bytes](https://github.com/BleepLabs/Bleep-wiki/wiki/Memory-types,-variable-types,-and-analog-bit-depth)   
+More on audio   
+ 
   
 **Class 7:**    
 Accelerometer input  
