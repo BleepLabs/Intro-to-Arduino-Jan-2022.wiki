@@ -78,6 +78,7 @@ More on audio
  
   
 **Class 7:**    
+[Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/Intro-to-Arduino-Jan-2022/tree/main/Class_7)    
 Accelerometer input  
 Putting it all together  
   
