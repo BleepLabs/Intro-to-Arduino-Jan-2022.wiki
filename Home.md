@@ -80,6 +80,7 @@ More on audio
 **Class 7:**    
 [Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/Intro-to-Arduino-Jan-2022/tree/main/Class_7)    
 Accelerometer input  
+[Info on digital communication](https://github.com/BleepLabs/Arduino-Light-And-Sound/wiki/SPI,-i2c,-and-other-serial-communication-methods)  
 Putting it all together  
   
 
